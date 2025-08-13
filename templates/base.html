@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="{% block meta_description %}Sistem deteksi iklan judi online menggunakan AI{% endblock %}"
+    />
+    <meta name="author" content="DetectAI" />
+
+    <title>
+      {% block title %}DetectAI - Deteksi Iklan Judi Online{% endblock %}
+    </title>
+
+    <!-- Preconnect for fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="{{ url_for('static', filename='images/favicon.svg') }}"
+    />
+    <link
+      rel="shortcut icon"
+      href="{{ url_for('static', filename='images/favicon.svg') }}"
+    />
+
+    <!-- Stylesheets -->
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/base.css') }}"
+    />
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/components.css') }}"
+    />
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/pages.css') }}"
+    />
+
+    {% block head %}{% endblock %}
+  </head>
+  <body>
+    <!-- Header Navigation -->
+    <header class="header">
+      <div class="container">
+        <nav class="nav">
+          <a href="{{ url_for('home') }}" class="logo">
+            <img
+              src="{{ url_for('static', filename='images/favicon.svg') }}"
+              alt="DetectAI Logo"
+              class="logo-icon"
+              width="32"
+              height="32"
+            />
+            <span class="logo-text">DetectAI</span>
+          </a>
+
+          <ul class="nav-menu" id="nav-menu">
+            <li>
+              <a
+                href="{{ url_for('home') }}"
+                class="nav-link {% if request.endpoint == 'home' %}active{% endif %}"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                href="{{ url_for('detect') }}"
+                class="nav-link {% if request.endpoint == 'detect' %}active{% endif %}"
+                >Detect</a
+              >
+            </li>
+            <li>
+              <a
+                href="{{ url_for('about') }}"
+                class="nav-link {% if request.endpoint == 'about' %}active{% endif %}"
+                >About</a
+              >
+            </li>
+          </ul>
+
+          <!-- Mobile menu toggle -->
+          <button
+            class="mobile-toggle"
+            id="mobile-toggle"
+            aria-label="Toggle menu"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">{% block content %}{% endblock %}</main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <div class="logo">
+              <img
+                src="{{ url_for('static', filename='images/favicon.svg') }}"
+                alt="DetectAI Logo"
+                class="logo-icon"
+                width="24"
+                height="24"
+              />
+              <span class="logo-text">DetectAI</span>
+            </div>
+            <p>
+              Sistem deteksi iklan judi online menggunakan teknologi AI terdepan
+            </p>
+          </div>
+
+          <div class="footer-section">
+            <h4>Teknologi</h4>
+            <ul>
+              <li>Detectron2</li>
+              <li>TrOCR</li>
+              <li>NLP Classification</li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>Fitur</h4>
+            <ul>
+              <li>Deteksi Gambar</li>
+              <li>Deteksi Video</li>
+              <li>Analisis Real-time</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; 2025 andrymldni Project. Dibuat dengan
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="#ff4d4f"
+              stroke="#ff4d4f"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="icon-heart"
+            >
+              <path
+                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+              ></path>
+            </svg>
+            untuk memenuhi skripsi.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="{{ url_for('static', filename='js/core.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/ui.js') }}"></script>
+    {% block scripts %}{% endblock %}
+  </body>
+</html>

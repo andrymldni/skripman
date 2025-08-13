@@ -1,0 +1,240 @@
+{% extends 'base.html' %} {% block title %}Tentang - DetectAI{% endblock %} {%
+block meta_description %}Informasi tentang DetectAI dan teknologi yang
+digunakan{% endblock %} {% block content %}
+<!-- About Header -->
+<section class="page-header">
+  <div class="container">
+    <div class="header-content">
+      <h1>Tentang Deteksi Iklan<br />Judi Online</h1>
+      <p>
+        DetectAI dikembangkan sebagai respons terhadap meningkatnya iklan judi
+        online yang tersembunyi dalam konten media sosial. Sistem ini
+        menggunakan kombinasi teknologi computer vision dan natural language
+        processing untuk memberikan solusi deteksi otomatis yang akurat dan
+        efisien.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Technology Section -->
+<section class="technology-detail">
+  <div class="container">
+    <div class="section-header">
+      <h2>Teknologi yang digunakan</h2>
+    </div>
+
+    <div class="tech-grid">
+      <div class="tech-card">
+        <div class="tech-icon">
+          <svg
+            width="40"
+            height="40"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"
+            />
+          </svg>
+        </div>
+        <h3>Faster R-CNN</h3>
+        <p>
+          Faster R-CNN adalah model Computer Vision yang berperan sebagai "mata"
+          sistem untuk mendeteksi dan melokalisasi objek dalam gambar
+          menggunakan bounding box. Model ini diimplementasikan melalui pustaka
+          Detectron2 dari Meta yang dikenal andal dan fleksibel.
+        </p>
+      </div>
+
+      <div class="tech-card">
+        <div class="tech-icon">
+          <svg
+            width="40"
+            height="40"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+            />
+          </svg>
+        </div>
+        <h3>TrOCR</h3>
+        <p>
+          TrOCR adalah model OCR modern berbasis arsitektur Transformer,
+          membuatnya unggul dalam mengangkali teks meski dalam kondisi sulit
+          seperti font tidak biasa atau latar yang bising. Kami memakai model
+          pre-trained dari Hugging Face untuk efisiensi dan akurasi tinggi.
+        </p>
+      </div>
+
+      <div class="tech-card">
+        <div class="tech-icon">
+          <svg
+            width="40"
+            height="40"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"
+            />
+          </svg>
+        </div>
+        <h3>BERT NLP</h3>
+        <p>
+          BERT adalah model NLP berbasis Transformer yang memahami arti kata
+          berdasarkan konteks di sekitarnya, baik sebelum maupun sesudah kata
+          tersebut. Hal ini memungkinkan BERT menangkap makna kalimat secara
+          lebih akurat dibanding metode pencocokan kata kunci biasa.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Workflow Section -->
+<section class="workflow">
+  <div class="container">
+    <div class="section-header">
+      <h2>Cara Kerja DetectAI</h2>
+    </div>
+
+    <div class="workflow-steps">
+      <div class="step-item">
+        <div class="step-number">1</div>
+        <div class="step-content">
+          <h3>Upload Gambar</h3>
+          <p>Unggah gambar atau video yang ingin dianalisis</p>
+        </div>
+      </div>
+
+      <div class="step-connector">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M13 7l5 5m0 0l-5 5m5-5H6"
+          />
+        </svg>
+      </div>
+
+      <div class="step-item">
+        <div class="step-number">2</div>
+        <div class="step-content">
+          <h3>Deteksi Objek</h3>
+          <p>Detectron2 menganalisis media untuk mendeteksi area watermark</p>
+        </div>
+      </div>
+
+      <div class="step-connector">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M13 7l5 5m0 0l-5 5m5-5H6"
+          />
+        </svg>
+      </div>
+
+      <div class="step-item">
+        <div class="step-number">3</div>
+        <div class="step-content">
+          <h3>Ekstraksi Teks</h3>
+          <p>TrOCR mengekstrak teks dari area yang terdeteksi</p>
+        </div>
+      </div>
+
+      <div class="step-connector">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M13 7l5 5m0 0l-5 5m5-5H6"
+          />
+        </svg>
+      </div>
+
+      <div class="step-item">
+        <div class="step-number">4</div>
+        <div class="step-content">
+          <h3>Analisis NLP</h3>
+          <p>Model NLP mengklasifikasi apakah mengandung iklan judi</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Developer Section -->
+<section class="developer">
+  <div class="container">
+    <div class="section-header">
+      <h2>Dikembangkan Oleh</h2>
+    </div>
+
+    <div class="developer-card">
+      <div class="dev-photo">
+        <img
+          src="{{ url_for('static', filename='images/andrymldni.jpg') }}"
+          alt="Andry Syva Maldini - Developer DetectAI"
+          loading="lazy"
+        />
+      </div>
+
+      <div class="dev-info">
+        <h3>Andry Syva Maldini</h3>
+        <p class="dev-role">Data Science at UPN Veteran Jawa Timur</p>
+
+        <div class="dev-description">
+          <p>
+            DetectAI dikembangkan oleh Andry Syva Maldini, seorang mahasiswa UPN
+            Veteran Jawa Timur yang memiliki minat besar pada pemanfaatan AI
+            untuk kebaikan sosial (AI for social good). Proyek ini lahir dari
+            keprihatian pribadi saya terhadap maraknya iklan judi online yang
+            menargetkan teman-teman dan keluarga di sekitar saya. Harapan saya,
+            alat sederhana ini bisa menjadi langkah kecil yang membawa perubahan
+            besar.
+          </p>
+        </div>
+
+        <div class="dev-action">
+          <a href="{{ url_for('detect') }}" class="btn-primary">
+            <span>Mulai Deteksi</span>
+            <svg
+              width="20"
+              height="20"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M13 7l5 5m0 0l-5 5m5-5H6"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,1422 @@
+/* ==================== PAGE HEADER ==================== */
+.page-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 3rem 0;
+  text-align: center;
+}
+
+.header-content h1 {
+  color: white;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.header-content p {
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* ==================== HERO SECTION ==================== */
+.hero {
+  min-height: calc(100vh - 72px); /* Tinggi viewport dikurangi header */
+  margin-bottom: 0;
+  display: flex;
+  align-items: center;
+  border-bottom: none;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(
+      circle at 20% 30%,
+      rgba(255, 255, 255, 0.15) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      circle at 80% 70%,
+      rgba(59, 130, 246, 0.2) 0%,
+      transparent 50%
+    );
+  pointer-events: none;
+}
+
+.main {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+  color: white;
+}
+
+.hero-description {
+  font-size: 1.2rem;
+  margin-bottom: 3rem;
+  opacity: 0.95;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  color: rgba(255, 255, 255, 0.95);
+  line-height: 1.6;
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 0;
+  gap: 1.5rem;
+}
+
+/* ==================== TECHNOLOGY SECTION ==================== */
+.tech-card,
+.tech-card::before,
+.tech-card:hover,
+.tech-card:hover::before,
+.tech-icon,
+.tech-icon svg,
+.tech-card:hover .tech-icon,
+.tech-card:hover .tech-icon svg {
+  transition: none !important;
+  transform: none !important;
+  animation: none !important;
+}
+
+.technology,
+.technology-detail {
+  padding: 5rem 0;
+  background: white;
+  margin-top: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-header h2 {
+  font-size: 2.1rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #1f2937;
+  position: relative;
+  display: inline-block;
+}
+
+.section-header h2::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 160px;
+  height: 4px;
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+  border-radius: 2px;
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.tech-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05) !important;
+}
+
+.tech-card:hover {
+  transform: none;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.tech-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+  border-radius: 16px 16px 0 0;
+  opacity: 1 !important;
+}
+
+.tech-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 1.5rem;
+  background: #f0f7ff;
+  border: none;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 16px rgba(59, 130, 246, 0.1);
+}
+
+.tech-icon svg {
+  width: 40px;
+  height: 40px;
+  color: #3b82f6;
+}
+
+.tech-card:hover .tech-icon {
+  background: #f0f7ff;
+  border-color: transparent;
+  transform: none;
+}
+
+.tech-card:hover .tech-icon svg {
+  color: #3b82f6;
+}
+
+.tech-card h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #1f2937;
+}
+
+.tech-card p {
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+/* ==================== WORKFLOW SECTION ==================== */
+.workflow {
+  padding: 5rem 0;
+  background: #f9fafb;
+}
+
+.workflow-steps {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 3rem;
+  position: relative;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.workflow-steps::before {
+  content: "";
+  position: absolute;
+  top: 30px;
+  left: 15%;
+  right: 15%;
+  height: 2px;
+  background: #e5e7eb;
+  z-index: 0;
+}
+
+.step-item {
+  text-align: center;
+  flex: 1;
+  position: relative;
+  z-index: 1;
+  max-width: 150px;
+}
+
+.step-number {
+  width: 60px;
+  height: 60px;
+  background: #3b82f6;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.5rem;
+  margin: 0 auto 1rem;
+  border: 4px solid white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.step-item:hover .step-number {
+  transform: scale(1.1);
+  box-shadow: 0 4px 20px rgba(59, 130, 246, 0.3);
+}
+
+.step-content h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #1f2937;
+}
+
+.step-content p {
+  color: #6b7280;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.step-connector {
+  color: #9ca3af;
+  font-size: 1.5rem;
+  margin: 0 1rem;
+  position: relative;
+  z-index: 1;
+}
+
+.step-connector svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* ==================== DEVELOPER SECTION ==================== */
+/* ==================== DEVELOPER SECTION ==================== */
+.developer {
+  padding: 4rem 0; /* Kurangi padding section */
+  background: #f9fafb;
+}
+
+.developer-card {
+  max-width: 700px;
+  margin: 0 auto;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 2rem; /* Kurangi padding card */
+  text-align: left;
+  transition: all 0.3s ease;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1.5rem; /* Kurangi gap antar kolom */
+  align-items: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+.developer-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(59, 130, 246, 0.1);
+  border-color: #c7d2fe;
+}
+
+.dev-photo {
+  width: 120px; /* Kurangi ukuran foto */
+  height: 120px;
+  margin: 0;
+  position: relative;
+  overflow: hidden;
+  border-radius: 50%;
+  border: 3px solid #e5e7eb;
+  transition: all 0.3s ease;
+  background: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.dev-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all 0.3s ease;
+}
+
+.developer-card:hover .dev-photo {
+  border-color: #3b82f6;
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(59, 130, 246, 0.2);
+}
+
+.developer-card:hover .dev-photo img {
+  transform: scale(1.05);
+}
+
+/* Placeholder for developer photo */
+.photo-placeholder {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  border-radius: 50%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.photo-placeholder::before {
+  content: "A";
+  font-family: "Inter", sans-serif;
+}
+
+.dev-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.dev-info h3 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+  color: #1f2937;
+  position: relative;
+  display: inline-block;
+}
+
+/* Efek underline gradient pada nama */
+.dev-info h3::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+  border-radius: 3px;
+}
+
+.developer-card:hover .dev-info h3::after {
+  width: 100%;
+}
+
+.dev-role {
+  color: #3b82f6;
+  font-weight: 500;
+  margin-bottom: 1rem; /* Kurangi margin */
+  font-size: 0.95rem; /* Kurangi ukuran font */
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Icon untuk role */
+.dev-role::before {
+  content: "🎓";
+  margin-right: 6px;
+  font-size: 1.1rem;
+}
+
+.dev-description {
+  margin-bottom: 1.25rem; /* Kurangi margin */
+}
+
+.dev-description p {
+  color: #4b5563;
+  line-height: 1.6; /* Kurangi line height */
+  text-align: left;
+  margin-bottom: 0; /* Hapus margin bottom */
+  font-size: 0.95rem; /* Kurangi ukuran font */
+}
+
+.dev-action {
+  margin-top: 0.75rem; /* Kurangi margin */
+}
+
+/* Styling untuk tombol Mulai Deteksi */
+.dev-action .btn-primary {
+  background: #3b82f6;
+  color: white;
+  border-radius: 8px;
+  padding: 0.6rem 1.25rem; /* Kurangi padding tombol */
+  font-weight: 600;
+  font-size: 0.9rem; /* Kurangi ukuran font tombol */
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.dev-action .btn-primary:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(59, 130, 246, 0.4);
+}
+
+.dev-action .btn-primary svg {
+  width: 16px; /* Kurangi ukuran icon */
+  height: 16px;
+  transition: transform 0.3s ease;
+}
+
+.dev-action .btn-primary:hover svg {
+  transform: translateX(3px);
+}
+
+/* Responsivitas */
+@media (max-width: 768px) {
+  .developer-card {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 1.5rem; /* Kurangi padding lebih lanjut */
+    gap: 1rem; /* Kurangi gap */
+  }
+
+  .dev-photo {
+    margin: 0 auto 0.25rem;
+    width: 100px; /* Lebih kecil di mobile */
+    height: 100px;
+  }
+
+  .dev-info h3::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .dev-description p {
+    text-align: center;
+  }
+
+  .dev-action {
+    display: flex;
+    justify-content: center;
+  }
+
+  .dev-role {
+    justify-content: center;
+  }
+}
+
+/* Untuk tampilan mobile, tetap rata tengah */
+@media (max-width: 768px) {
+  .dev-info h3::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+/* ==================== UPLOAD SECTION ==================== */
+.upload-section {
+  padding: 4rem 0;
+  background: white;
+}
+
+.upload-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.file-type-selector {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.type-option {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.type-option:hover {
+  border-color: #3b82f6;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.15);
+}
+
+.type-option.active {
+  border-color: #3b82f6;
+  background: #eff6ff;
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.2);
+}
+
+.type-icon {
+  width: 48px;
+  height: 48px;
+  background: #f3f4f6;
+  border-radius: 8px;
+  margin: 0 auto 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.type-option.active .type-icon {
+  background: #3b82f6;
+}
+
+.type-icon svg {
+  width: 24px;
+  height: 24px;
+  color: #6b7280;
+  transition: color 0.3s ease;
+}
+
+.type-option.active .type-icon svg {
+  color: white;
+}
+
+.type-content h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #1f2937;
+}
+
+.type-content p {
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.type-time {
+  background: #3b82f6;
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  display: inline-block;
+}
+
+/* ==================== DROP ZONE ==================== */
+.drop-zone {
+  border: 2px dashed #d1d5db;
+  border-radius: 16px;
+  padding: 3rem 2rem;
+  text-align: center;
+  background: #fafafa;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+
+.drop-zone:hover,
+.drop-zone.dragover {
+  border-color: #3b82f6;
+  background: #eff6ff;
+  transform: translateY(-2px);
+}
+
+.drop-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.drop-visual {
+  margin-bottom: 1rem;
+}
+
+.upload-icon {
+  width: 64px;
+  height: 64px;
+  background: #e5e7eb;
+  border-radius: 50%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.drop-zone:hover .upload-icon {
+  background: #3b82f6;
+  transform: scale(1.05);
+}
+
+.upload-icon svg {
+  width: 32px;
+  height: 32px;
+  color: #6b7280;
+  transition: color 0.3s ease;
+}
+
+.drop-zone:hover .upload-icon svg {
+  color: white;
+}
+
+.drop-text h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #1f2937;
+}
+
+.drop-text p {
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+}
+
+.file-info {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin-top: 1rem;
+}
+
+.info-item {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.info-label {
+  font-weight: 500;
+}
+
+/* ==================== FILE PREVIEW ==================== */
+.file-preview {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-top: 2rem;
+  animation: fadeInUp 0.3s ease;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.preview-content {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.preview-media {
+  width: 120px;
+  height: 120px;
+  background: #f3f4f6;
+  border-radius: 8px;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.preview-media img,
+.preview-media video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.preview-info h4 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #1f2937;
+}
+
+.file-details {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1rem;
+  color: #6b7280;
+}
+
+.detail-item {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.detail-label {
+  font-weight: 500;
+}
+
+.detect-action {
+  text-align: center;
+  padding-top: 1rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* ==================== LOADING SECTION ==================== */
+/* [PERBAIKAN] Semua gaya di bawah ini telah diperbarui untuk animasi yang lebih baik */
+.loading-section {
+  padding: 5rem 0;
+  background: white; /* Fallback background */
+}
+
+/* [PERBAIKAN] Kontainer loading dengan latar belakang gradien animasi */
+.loading-container {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #f0f7ff 0%, #f9fafb 100%);
+  padding: 2rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.loading-container::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  right: -50%;
+  bottom: -50%;
+  background: linear-gradient(
+    45deg,
+    rgba(59, 130, 246, 0.03) 0%,
+    rgba(139, 92, 246, 0.03) 25%,
+    rgba(59, 130, 246, 0.03) 50%,
+    rgba(139, 92, 246, 0.03) 75%,
+    rgba(59, 130, 246, 0.03) 100%
+  );
+  z-index: 0;
+  animation: gradientBg 6s linear infinite;
+  background-size: 400% 400%;
+}
+
+@keyframes gradientBg {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.loading-visual,
+.loading-content {
+  position: relative;
+  z-index: 1;
+}
+
+.loading-visual {
+  margin-bottom: 2rem;
+}
+
+.loading-spinner {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 1.5rem;
+}
+
+/* [PERBAIKAN] Animasi spin yang dioptimalkan */
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.spinner-ring {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 4px solid rgba(59, 130, 246, 0.2);
+  border-top-color: #3b82f6;
+  border-radius: 50%;
+  animation: spin 1s linear infinite !important; /* !important untuk memastikan anmasi berjalan */
+  will-change: transform;
+}
+
+.spinner-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.loading-icon svg {
+  width: 32px;
+  height: 32px;
+  color: #3b82f6;
+  animation: pulse-icon 2s infinite ease-in-out;
+}
+
+@keyframes pulse-icon {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.loading-progress {
+  margin-bottom: 2rem;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+/* [PERBAIKAN] Transisi mulus untuk progress fill */
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+  border-radius: 4px;
+  transition: width 0.3s ease-out;
+  will-change: width;
+  width: 0%;
+}
+
+.progress-percentage {
+  font-weight: 600;
+  color: #3b82f6;
+}
+
+.loading-content h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #1f2937;
+}
+
+.loading-content p {
+  color: #6b7280;
+  margin-bottom: 2rem;
+}
+
+.loading-steps {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.loading-steps .step-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  opacity: 0.5;
+  min-width: 100px;
+}
+
+/* [PERBAIKAN] Efek pulse untuk step aktif */
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.03);
+  }
+}
+
+.loading-steps .step-item.active {
+  opacity: 1;
+  background: rgba(59, 130, 246, 0.1);
+  transform: scale(1.05);
+  animation: pulse 2s infinite;
+}
+
+/* [PERBAIKAN] Gaya untuk step yang sudah selesai */
+.loading-steps .step-item.completed {
+  opacity: 1;
+  background: rgba(16, 185, 129, 0.1);
+}
+
+.loading-steps .step-item.completed .step-icon {
+  background: #10b981 !important;
+}
+
+.loading-steps .step-item.completed .step-icon svg {
+  color: white !important;
+}
+
+.step-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #f3f4f6;
+  transition: all 0.3s ease;
+}
+
+.loading-steps .step-item.active .step-icon {
+  background: #3b82f6;
+}
+
+.step-icon svg {
+  width: 20px;
+  height: 20px;
+  color: #6b7280;
+}
+
+.loading-steps .step-item.active .step-icon svg,
+.loading-steps .step-item.completed .step-icon svg {
+  color: white;
+}
+
+.loading-steps .step-item span {
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-align: center;
+  color: #6b7280;
+}
+
+.estimated-time {
+  background: rgba(59, 130, 246, 0.1);
+  padding: 1rem;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.time-label {
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.time-value {
+  color: #3b82f6;
+  font-weight: 600;
+}
+
+/* ==================== RESULTS SECTION ==================== */
+.results-section {
+  padding: 4rem 0;
+  background: white;
+}
+
+.results-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+  color: #1f2937;
+}
+
+.detection-results {
+  display: grid;
+  grid-template-columns: minmax(250px, 300px) 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  align-items: start;
+}
+
+.result-visual {
+  text-align: center;
+}
+
+.result-visual h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #1f2937;
+}
+
+.media-container {
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+  padding: 0.75rem;
+  border-radius: 12px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  max-height: 450px;
+}
+
+.media-container img,
+.media-container video {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.media-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #9ca3af;
+  height: 100%;
+}
+
+.placeholder-icon svg {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 1rem;
+}
+
+.result-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.detection-status {
+  background: #fee2e2;
+  color: #dc2626;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 1rem;
+  border: 1px solid #fca5a5;
+}
+
+.detection-status.safe {
+  background: #dcfce7;
+  color: #16a34a;
+  border-color: #86efac;
+}
+
+.details-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.detail-card {
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1.25rem;
+  transition: all 0.3s ease;
+}
+
+.detail-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.detail-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.detail-icon {
+  width: 36px;
+  height: 36px;
+  background: rgba(59, 130, 246, 0.1);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.detail-icon svg {
+  width: 18px;
+  height: 18px;
+  color: #3b82f6;
+}
+
+.detail-header h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0;
+}
+
+.detail-content {
+  color: #1f2937;
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+.detail-content p {
+  color: #1f2937;
+  font-weight: 500;
+  margin: 0;
+}
+
+.process-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.info-label {
+  font-weight: 500;
+  color: #6b7280;
+}
+
+.result-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* ==================== RESPONSIVE DESIGN ==================== */
+@media (max-width: 1024px) {
+  .detection-results {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .workflow-steps {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .workflow-steps::before {
+    display: none;
+  }
+
+  .step-connector {
+    transform: rotate(90deg);
+  }
+
+  .tech-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  }
+
+  .media-container {
+    height: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .file-type-selector {
+    grid-template-columns: 1fr;
+  }
+
+  .preview-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .file-details {
+    justify-content: center;
+  }
+
+  .loading-steps {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .loading-steps .step-item {
+    flex-direction: row;
+    justify-content: center;
+    min-width: auto;
+  }
+
+  .result-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .developer-card {
+    padding: 2rem 1.5rem;
+  }
+
+  .workflow-steps {
+    max-width: 100%;
+    padding: 0 1rem;
+  }
+
+  .step-item {
+    max-width: 120px;
+  }
+
+  .step-connector {
+    margin: 1rem 0;
+    transform: rotate(90deg);
+  }
+
+  .detection-results {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .media-container {
+    height: 220px;
+  }
+
+  .results-container {
+    max-width: 100%;
+    padding: 0 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 3rem 0;
+  }
+
+  .page-header {
+    padding: 2rem 0;
+  }
+
+  .upload-section,
+  .technology,
+  .workflow,
+  .developer,
+  .results-section {
+    padding: 3rem 0;
+  }
+
+  .drop-zone {
+    padding: 2rem 1rem;
+  }
+
+  .file-info {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .tech-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .workflow-steps .step-item {
+    max-width: 100px;
+  }
+
+  .step-number {
+    width: 50px;
+    height: 50px;
+    font-size: 1.2rem;
+  }
+
+  .media-container {
+    height: 200px;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+  }
+
+  .detection-results {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
+/* Responsivitas untuk layar kecil */
+@media (max-width: 768px) {
+  .developer-card {
+    grid-template-columns: 1fr; /* Ubah ke 1 kolom */
+    text-align: center;
+    padding: 2rem;
+    gap: 1.5rem;
+  }
+
+  .dev-photo {
+    margin: 0 auto 0.5rem; /* Center foto pada tampilan mobile */
+    width: 120px;
+    height: 120px;
+  }
+
+  .dev-description p {
+    text-align: center;
+  }
+}
+
+/* Tambahkan animation untuk fallback foto */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.dev-photo::before {
+  animation: fadeIn 0.3s ease forwards;
+}
